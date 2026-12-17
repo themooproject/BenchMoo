@@ -7,7 +7,7 @@
 
 O BenchMoo é um projeto de benchmark que utiliza a multiplicação de vacas para testar o desempenho de dispositivos. A ideia é simples: deixar as vacas se multiplicarem enquanto o programa acompanha o comportamento do sistema.
 
-🌐 [Testar online](https://pixelcatbr.github.io/BenchMoo/) · 🏆 [Acessar o MooScore](https://pixelcatbr.github.io/MooScore/)
+🌐 [Testar online](https://themooproject.github.io/BenchMoo/) · 🏆 [Acessar o MooScore](https://themooproject.github.io/MooScore/)
 
 ---
 
